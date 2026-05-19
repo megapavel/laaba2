@@ -1,0 +1,38 @@
+
+body{
+  margin: auto;
+}
+
+.gallery {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        }
+
+.main-image img {
+        width: 500px;
+        max-width: 100%;
+        height: auto;
+        
+   }
+
+
+.thumbnail-list a {
+  display: inline-block; 
+  width: 125px; 
+  text-decoration: none;
+  
+}
+
+.thumbnail-list img {
+  width: 100%;
+  height: auto;  
+
+}
+
+.thumbnail-list img:hover {
+
+    transform: scale(1.1);
+    border: 2px solid #ff6b6b; 
+
+}
